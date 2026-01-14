@@ -37,6 +37,43 @@ Use this as a framework for:
 - Development practices that marry technology with craftsmanship
 - Building things that make a dent in the universe
 
+## 📘 TypeScript Type Safety Masterclass
+
+This repository includes a comprehensive demonstration of TypeScript type strengthening:
+
+**Before (`src/before/`)** - Examples of weak typing:
+- `any` types everywhere
+- Missing return type annotations
+- Loose object shapes
+- No null safety
+- Implicit types
+
+**After (`src/after/`)** - Examples of strong typing:
+- Zero `any` types
+- Branded types for IDs
+- Discriminated unions
+- Comprehensive type guards
+- Full null safety
+- Generic utilities
+
+**Learn More:** See [`docs/TYPING_IMPROVEMENTS.md`](./docs/TYPING_IMPROVEMENTS.md) for detailed explanations and [`src/examples/comparison.ts`](./src/examples/comparison.ts) for side-by-side comparisons.
+
+### Quick Start
+
+```bash
+# Install dependencies
+npm install
+
+# Type-check the strong typing examples
+npm run type-check
+
+# Build the project
+npm run build
+
+# Compare weak vs strong (see errors in weak typing)
+npm run type-check:before
+```
+
 ---
 
 *"Simplicity is the ultimate sophistication."*

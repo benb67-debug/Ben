@@ -1,0 +1,26 @@
+{
+  "name": "ultrathink-typescript-mastery",
+  "version": "1.0.0",
+  "description": "A demonstration of moving from weak to strong TypeScript typing - crafted with ultrathink principles",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "build:before": "tsc --noEmit src/before/**/*.ts",
+    "type-check": "tsc --noEmit",
+    "type-check:before": "tsc --noEmit --strict false src/before/**/*.ts",
+    "compare": "echo 'Comparing type safety...' && npm run type-check:before && npm run type-check"
+  },
+  "keywords": [
+    "typescript",
+    "types",
+    "type-safety",
+    "best-practices",
+    "ultrathink"
+  ],
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
