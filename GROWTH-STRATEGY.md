@@ -177,13 +177,13 @@ Signup → Onboarding → First Meal Plan → First Logged Meal → Day 7 Retent
 |------|-------|----------|--------|
 | Free | $0 | 3-day plans, basic tracking | Lead gen |
 | Starter | $9/mo | Full plans, macro tracking | Beginners |
-| Pro | $19/mo | AI suggestions, grocery lists | Serious |
+| Pro | $19/mo | Advanced tracking, grocery lists | Serious |
 | Elite | $49/mo | 1-on-1 coaching, custom recipes | Competitors |
 
 ### Conversion Triggers
 
 1. **Day 4 Paywall**: Free trial shows 3 days, Day 4 requires upgrade
-2. **Feature Gating**: Grocery lists, AI suggestions premium only
+2. **Feature Gating**: Grocery lists, custom recipes premium only
 3. **Social Proof**: "10,000 athletes use Pro for competition prep"
 4. **Urgency**: "Lock in $9/mo - price increases next week"
 

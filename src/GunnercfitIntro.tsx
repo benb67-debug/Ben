@@ -108,7 +108,7 @@ const MealSystemBadge: React.FC = () => {
 
 const FeatureList: React.FC = () => {
   const frame = useCurrentFrame();
-  const features = ["AI-Powered Plans", "Macro Tracking", "Smart Grocery Lists"];
+  const features = ["Custom Meal Plans", "Macro Tracking", "Smart Grocery Lists"];
 
   return (
     <div
