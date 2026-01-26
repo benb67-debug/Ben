@@ -1,0 +1,21 @@
+{
+  "name": "gunnercfit-intro",
+  "version": "1.0.0",
+  "description": "Gunnercfit intro video",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion render GunnercfitIntro out/video.mp4",
+    "render": "remotion render"
+  },
+  "dependencies": {
+    "@remotion/captions": "^4.0.409",
+    "@remotion/cli": "^4.0.409",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "remotion": "^4.0.409"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "typescript": "^5.0.0"
+  }
+}
